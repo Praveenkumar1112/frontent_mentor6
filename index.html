@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: hsl(185, 75%, 39%);
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      width: 350px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .card-header {
+      background: url('images/bg-pattern-card.svg');
+      background-size: cover;
+      height: 120px;
+      position: relative;
+    }
+
+    .card-header img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      position: absolute;
+      left: 50%;
+      bottom: -50px;
+      transform: translateX(-50%);
+    }
+
+    .card-body {
+      margin-top: 60px;
+      padding: 10px 20px 20px;
+    }
+
+    .card-body h2 {
+      font-size: 18px;
+      margin: 10px 0 5px;
+    }
+
+    .card-body h2 span {
+      color: gray;
+      font-weight: normal;
+      margin-left: 5px;
+    }
+
+    .card-body p {
+      color: gray;
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-around;
+      border-top: 1px solid #eee;
+      padding: 15px 0;
+    }
+
+    .card-footer div {
+      text-align: center;
+    }
+
+    .card-footer h3 {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    .card-footer p {
+      margin: 5px 0 0;
+      font-size: 12px;
+      color: gray;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="card-header">
+      <img src="images/image-victor.jpg" alt="Victor Crest">
+    </div>
+    <div class="card-body">
+      <h2>Victor Crest <span>26</span></h2>
+      <p>London</p>
+    </div>
+    <div class="card-footer">
+      <div>
+        <h3>80K</h3>
+        <p>Followers</p>
+      </div>
+      <div>
+        <h3>803K</h3>
+        <p>Likes</p>
+      </div>
+      <div>
+        <h3>1.4K</h3>
+        <p>Photos</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
